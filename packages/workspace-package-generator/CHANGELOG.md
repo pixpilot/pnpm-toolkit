@@ -1,5 +1,14 @@
 # @pixpilot/workspace-package-generator
 
+## 2.1.9
+
+### Patch Changes
+
+- clean the build output before publishing
+- correct copyright formatting in license snapshots
+- update clean script to improve package cleanup
+- 738826c: Publishing works again: the prepublish script cleans the build output with a script that exists. No version since 2.1.2 reached npm.
+
 ## 2.1.8
 
 ### Patch Changes
